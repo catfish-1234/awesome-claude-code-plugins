@@ -161,6 +161,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [double-check](./plugins/double-check)
 - [optimize](./plugins/optimize)
 - [performance-benchmarker](./plugins/performance-benchmarker)
+- [Proctor](https://github.com/catfish-1234/proctor) - Flags suspicious test changes before you merge. Try it locally with `npx @kavishdua/proctor check`. MIT license.
 - [refractor](./plugins/refractor)
 - [sdlc-wizard](https://github.com/BaseInfinity/agentic-ai-sdlc-wizard) - SDLC enforcement plugin with hooks for TDD gates, planning workflow, confidence levels, and cross-model review. Installs via `npx agentic-sdlc-wizard init`.
 - [test-file](./plugins/test-file)
